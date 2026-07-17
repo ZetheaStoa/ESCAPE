@@ -1,0 +1,15 @@
+import pygame
+
+# WINDOW
+WIDTH = 800
+HEIGHT = 600
+FPS = 60
+
+# TILES
+TILE_SIZE = 40
+
+# COLOURS
+BACKGROUND = (30, 30, 30)
+WALL = (90, 90, 90)
+PLAYER = (255, 255, 255)
+EXIT = (0, 150, 255)
